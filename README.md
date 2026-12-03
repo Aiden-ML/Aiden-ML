@@ -34,12 +34,3 @@ Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
   <a href="https://www.typescriptlang.org/docs/"><img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML-cb4c2b?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML"></a>
 </p>
-
-## 贡献贪吃蛇
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aiden-ML/Aiden-ML/contribution-snake/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/Aiden-ML/Aiden-ML/contribution-snake/snake-light.svg" alt="Aiden 的 GitHub 贡献记录贪吃蛇动画">
-  </picture>
-</p>
