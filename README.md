@@ -13,13 +13,13 @@ Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
 
 ## Works
 
-### Vera Harness
+### VERA Harness
 
 面向编码任务的 Agent Harness。终端、消息渠道和定时任务共用同一套 Python 运行时，工具、记忆和子智能体可以按任务组合。
 
 [源码](https://github.com/Aiden-ML/Vera-Harness) · [项目官网](https://vera.z-space.online/)
 
-### NexRAG
+### NEX RAG
 
 面向企业知识问答的 RAG 平台。围绕知识库访问权限、回答引用和质量评测，让用户能从答案回到原文核对。
 
