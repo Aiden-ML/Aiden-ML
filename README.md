@@ -21,7 +21,13 @@ Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
 
 ### NEX RAG
 
-面向企业知识问答的 RAG 平台。围绕知识库访问权限、回答引用和质量评测，让用户能从答案回到原文核对。
+面向企业知识问答和研究分析的 Agentic RAG 平台。Agent 按用户权限检索资料，回答附上原文引用，可用于调研和分析。评测模块全程记录，帮助定位问题、发现短板。
+
+### Prototype Design Skill
+
+AI 产品原型设计 Skill `ai-prototype-studio`。从需求和竞品调研出发，梳理页面与交互状态，再通过 Google Stitch 生成设计稿，或交付可在浏览器中打开的单文件 HTML 原型。
+
+[源码与安装](https://github.com/Aiden-ML/Prototype-design-skill) · [EvalLens 示例](https://github.com/Aiden-ML/Prototype-design-skill/tree/main/examples/ai-eval-workbench)
 
 ## 技术栈
 
