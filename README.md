@@ -9,9 +9,15 @@
 
 Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
 
-我主要用 Python 开发后端，最近在做编码智能体和能追溯答案来源的企业知识问答系统。
+我主要用 Python 开发后端，最近在做能追溯答案来源的企业知识问答系统、编码智能体和自动化评测工具。
 
 ## Works
+
+### Vector RAG
+
+面向私有化部署的 Agentic RAG 工作台。支持按权限联合查询实时业务库与知识库文档，回答附上查询凭证与原文引用；线上对话与离线回归评测共用同一条链路，可按运行轨迹定位问题。
+
+[源码](https://github.com/Aiden-ML/Vector-RAG)
 
 ### VERA Harness
 
@@ -19,15 +25,11 @@ Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
 
 [源码](https://github.com/Aiden-ML/Vera-Harness) · [项目官网](https://vera.z-space.online/)
 
-### NEX RAG
+### EVALS Studio
 
-面向企业知识问答和研究分析的 Agentic RAG 平台。Agent 按用户权限检索资料，回答附上原文引用，可用于调研和分析。评测模块全程记录，帮助定位问题、发现短板。
+面向后端服务与 AI 应用的本地自动化评测工作台。把代码安全审计、接口契约测试、回归验收与 RAG/Agent 评测整合为 18 项可插拔能力，支持对话驱动与画布编排执行。
 
-### Prototype Design Skill
-
-AI 产品原型设计 Skill `ai-prototype-studio`。从需求和竞品调研出发，梳理页面与交互状态，再通过 Google Stitch 生成设计稿，或交付可在浏览器中打开的单文件 HTML 原型。
-
-[源码与安装](https://github.com/Aiden-ML/Prototype-design-skill) · [EvalLens 示例](https://github.com/Aiden-ML/Prototype-design-skill/tree/main/examples/ai-eval-workbench)
+[源码](https://github.com/Aiden-ML/EVALS-Studio)
 
 ## 技术栈
 
