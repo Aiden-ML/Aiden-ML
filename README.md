@@ -15,9 +15,9 @@ Hi 👋，我是 Aiden！我喜欢把想法做成能用的 AI 产品。
 
 ### Vector RAG
 
- Agentic RAG 工作台，支持按权限联合查询实时业务库与知识库文档，回答附上查询凭证与原文引用；线上对话与离线回归评测共用同一条链路，可按运行轨迹定位问题。
+企业级 Agentic RAG 工作台，实现多源数据治理，支持按权限联合查询实时业务库与知识库文档，回答附上查询凭证与原文引用；全链路可观测评测闭环，可按运行轨迹定位问题。
 
-[源码](https://github.com/Aiden-ML/Vector-RAG)
+[源码](https://github.com/Aiden-ML/Vector-RAG) · [项目官网](https://vector.z-space.online/)
 
 ### VERA Harness
 
